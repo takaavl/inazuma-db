@@ -1,0 +1,13 @@
+INAZUMA — VERSION COMPLETE (TURSO + PYTHON 3.13)
+
+Mise a jour complete du projet, pas un simple patch.
+
+INSTALLATION SANS PERDRE VOTRE CONFIGURATION LOCALE :
+1. Fermez le serveur Inazuma s'il tourne (CTRL+C dans la fenetre noire).
+2. Extrayez le contenu de cette archive dans votre dossier inazuma_dashboard existant.
+3. Acceptez de remplacer les fichiers existants.
+4. NE SUPPRIMEZ PAS le dossier .git (connexion GitHub), le fichier .env (identifiants Turso), ni vos fichiers de donnees locaux.
+5. Le fichier START_WINDOWS.bat fourni utilise Python 3.13 et cree un environnement .venv isole.
+
+Cette archive n'inclut volontairement ni .git, ni .env, ni token, ni base SQLite locale.
+Cela permet de conserver votre connexion GitHub, vos identifiants Turso et toute base locale existante.
